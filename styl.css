@@ -1,0 +1,51 @@
+
+body {
+    font-family: Helvetica, sans-serif;
+    margin: 0;
+}
+
+
+header, footer {
+    background-color: DarkGreen;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+nav {
+    background-color: ForestGreen;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+nav h2 {
+    display: inline-block;
+    width: 33.3%;
+    margin: 0;
+    padding: 10px 0;
+}
+
+main {
+    display: flex;
+}
+
+section {
+    background-color: LightGreen;
+    width: 33.3%;
+    height: 550px;
+    padding: 10px;
+    box-sizing: border-box;
+    overflow-y: auto;   
+  overflow-x: hidden;
+}
+
+table {
+    width: 90%;
+    
+}
+table, th, td {
+		border: 1px solid black;
+		border-collapse: collapse;
+	}
